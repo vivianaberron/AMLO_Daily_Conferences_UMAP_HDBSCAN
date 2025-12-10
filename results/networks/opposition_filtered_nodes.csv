@@ -1,0 +1,68 @@
+id,label,weight,degree,betweenness,community
+conservadurismo,conservadurismo,3.0,2,0.0,0
+ellos,ellos,67.0,18,0.05674986412475438,0
+empresas,empresas,13.0,10,0.029365776161210756,2
+la paz,la paz,23.0,9,0.008517287512019732,1
+trabajadores,trabajadores,7.0,5,0.000987708516242318,2
+violencia,violencia,28.0,10,0.015500229942723362,1
+los corruptos,los corruptos,3.0,2,0.0,0
+las mujeres,las mujeres,9.0,5,0.008011413520632131,1
+la empresa,la empresa,25.0,8,0.0,2
+inseguridad,inseguridad,3.0,4,0.020039508340649693,1
+la inseguridad,la inseguridad,11.0,7,0.003819139596136962,1
+los jóvenes,los jóvenes,27.0,9,0.031804214223002635,0
+donde,donde,50.0,11,0.013319954847610692,0
+el aeropuerto,el aeropuerto,50.0,9,0.0036508633304067886,3
+los conservadores,los conservadores,6.0,5,0.014710759925860895,0
+las causas,las causas,9.0,8,0.04313307412517246,1
+", cero",", cero",5.0,5,0.02723148961076968,4
+pensiones,pensiones,4.0,2,0.006511559847819724,2
+el cambio,el cambio,6.0,3,0.0,0
+cambio,cambio,3.0,2,0.0,0
+Pemex,Pemex,50.0,11,0.0068237245146814925,2
+yo,yo,411.0,27,0.027733182825368952,0
+las empresas,las empresas,42.0,14,0.020537020778460636,2
+homicidios,homicidios,17.0,6,0.008113842551946152,0
+el periodo neoliberal,el periodo neoliberal,30.0,12,0.010277046141839823,0
+Yo,Yo,42.0,15,0.0019290800897473414,0
+la impunidad,la impunidad,9.0,5,0.0,4
+México,México,166.0,19,0.023029460540435084,0
+nosotros,nosotros,126.0,22,0.030422467494460467,0
+esto,esto,228.0,27,0.09103362738130079,0
+cómo,cómo,113.0,16,0.0184811237928007,0
+los empresarios,los empresarios,10.0,9,0.013281282662318662,2
+cambios,cambios,3.0,3,0.006570090722856307,0
+lo,lo,1085.0,47,0.15011915213846735,0
+Poder Judicial,Poder Judicial,43.0,10,0.005615828420920606,7
+impunidad,impunidad,13.0,6,0.0,4
+el problema,el problema,13.0,6,0.0012071992976294996,1
+paz,paz,7.0,5,0.00268510389230319,1
+la violencia,la violencia,43.0,17,0.046090973702914,1
+la gente,la gente,98.0,17,0.013012667753668633,0
+la construcción,la construcción,15.0,9,0.05608721100380451,3
+los cambios,los cambios,8.0,5,0.01228103181571136,6
+el conservadurismo,el conservadurismo,3.0,3,0.021960575274886075,0
+eso,eso,1348.0,58,0.1743801998411305,0
+trabajo,trabajo,34.0,11,0.004452527279568544,2
+le,le,335.0,27,0.045807726075504845,0
+las refinerías,las refinerías,5.0,3,0.0017559262510974537,3
+2006,2006,7.0,4,0.0,5
+los caminos,los caminos,4.0,3,0.005110999623730088,6
+los derechos humanos,los derechos humanos,19.0,6,0.007821188176763241,0
+país,país,12.0,5,0.0005755536045263876,4
+los fraudes electorales,los fraudes electorales,3.0,2,0.006570090722856307,0
+la industria,la industria,4.0,2,0.0017559262510974537,3
+Santa Lucía,Santa Lucía,11.0,5,0.002385133157740708,3
+fraude,fraude,14.0,7,0.014537606087211,5
+qué,qué,198.0,21,0.016600819432250512,0
+los trabajadores,los trabajadores,41.0,18,0.08526345861727777,2
+la corrupción,la corrupción,44.0,17,0.07216369134718563,4
+la refinería,la refinería,18.0,6,0.00956248170910155,3
+les,les,353.0,31,0.05123158716222808,0
+corrupción,corrupción,25.0,15,0.05336552531460347,4
+el fraude,el fraude,19.0,9,0.00636523266022827,5
+el Poder Judicial,el Poder Judicial,47.0,9,0.007987374054099251,7
+que,que,2922.0,68,0.09486391571553994,0
+todos,todos,95.0,18,0.04740547960477723,0
+el fraude electoral,el fraude electoral,10.0,5,0.0035996488147497802,5
+aeropuerto,aeropuerto,45.0,9,0.006365232660228271,3

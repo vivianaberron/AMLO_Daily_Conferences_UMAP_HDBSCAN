@@ -1,0 +1,54 @@
+source,target,weight
+la Guardia Nacional,les,5.0
+Estados Unidos,el gobierno,22.0
+Estados Unidos,México,25.0
+todos,les,5.0
+todos,la gente,6.0
+todos,yo,13.0
+todos,nosotros,8.0
+todos,la política,10.0
+el gobierno,nosotros,5.0
+el gobierno,yo,7.0
+México,yo,14.0
+México,el pueblo,21.0
+México,pueblo,31.0
+México,les,11.0
+México,nosotros,7.0
+la Comisión Federal de Electricidad,Pemex,16.0
+la Comisión Federal de Electricidad,les,7.0
+la corrupción,corrupción,14.0
+Poder Judicial,el Poder Judicial,40.0
+Poder Judicial,yo,5.0
+la gente,yo,14.0
+la gente,el pueblo,14.0
+la gente,pueblo,15.0
+la gente,les,7.0
+la gente,nosotros,6.0
+la gente,ellos,5.0
+la gente,qué,10.0
+qué,ellos,5.0
+qué,nada,7.0
+qué,nosotros,8.0
+qué,les,19.0
+qué,los jóvenes,5.0
+qué,yo,42.0
+la fiscalía,yo,9.0
+las empresas,les,17.0
+las empresas,los trabajadores,5.0
+las empresas,Pemex,5.0
+las empresas,ellos,5.0
+nosotros,les,14.0
+nosotros,nadie,5.0
+nosotros,yo,14.0
+nosotros,nada,5.0
+yo,les,50.0
+yo,nada,11.0
+yo,la política,7.0
+yo,ellos,7.0
+yo,Yo,8.0
+pueblo,el pueblo,56.0
+nada,nadie,8.0
+nada,les,7.0
+los trabajadores,les,6.0
+ellos,les,10.0
+Pemex,les,5.0

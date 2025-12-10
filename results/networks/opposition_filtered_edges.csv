@@ -1,0 +1,402 @@
+source,target,weight
+conservadurismo,eso,3.0
+conservadurismo,que,3.0
+ellos,que,63.0
+ellos,eso,30.0
+ellos,lo,15.0
+ellos,qué,5.0
+ellos,cómo,3.0
+ellos,donde,3.0
+ellos,les,10.0
+ellos,la gente,5.0
+ellos,yo,7.0
+ellos,le,3.0
+ellos,nosotros,4.0
+ellos,las empresas,5.0
+ellos,todos,2.0
+ellos,esto,4.0
+ellos,México,3.0
+ellos,los trabajadores,2.0
+ellos,empresas,2.0
+ellos,la construcción,2.0
+empresas,las empresas,6.0
+empresas,los trabajadores,2.0
+empresas,que,13.0
+empresas,le,3.0
+empresas,les,4.0
+empresas,los empresarios,2.0
+empresas,lo,3.0
+empresas,yo,2.0
+empresas,eso,2.0
+la paz,que,23.0
+la paz,eso,9.0
+la paz,la violencia,10.0
+la paz,violencia,5.0
+la paz,todos,2.0
+la paz,paz,7.0
+la paz,la inseguridad,2.0
+la paz,las causas,2.0
+la paz,lo,4.0
+trabajadores,los trabajadores,3.0
+trabajadores,que,7.0
+trabajadores,eso,3.0
+trabajadores,trabajo,3.0
+trabajadores,les,3.0
+violencia,inseguridad,2.0
+violencia,la inseguridad,5.0
+violencia,la violencia,28.0
+violencia,que,28.0
+violencia,eso,15.0
+violencia,todos,2.0
+violencia,lo,3.0
+violencia,yo,2.0
+violencia,las causas,4.0
+los corruptos,eso,3.0
+los corruptos,que,3.0
+las mujeres,lo,2.0
+las mujeres,que,9.0
+las mujeres,eso,4.0
+las mujeres,nosotros,2.0
+las mujeres,la violencia,3.0
+la empresa,eso,6.0
+la empresa,las empresas,14.0
+la empresa,les,9.0
+la empresa,que,25.0
+la empresa,lo,11.0
+la empresa,le,5.0
+la empresa,Pemex,3.0
+la empresa,los trabajadores,3.0
+inseguridad,la inseguridad,2.0
+inseguridad,la violencia,2.0
+inseguridad,que,3.0
+la inseguridad,la violencia,11.0
+la inseguridad,que,11.0
+la inseguridad,el problema,3.0
+la inseguridad,las causas,3.0
+los jóvenes,esto,4.0
+los jóvenes,que,25.0
+los jóvenes,trabajo,2.0
+los jóvenes,eso,10.0
+los jóvenes,cómo,2.0
+los jóvenes,qué,5.0
+los jóvenes,lo,2.0
+los jóvenes,los trabajadores,2.0
+los jóvenes,les,4.0
+donde,que,49.0
+donde,las empresas,2.0
+donde,les,3.0
+donde,le,5.0
+donde,yo,4.0
+donde,eso,12.0
+donde,lo,16.0
+donde,el aeropuerto,2.0
+donde,la gente,3.0
+donde,los trabajadores,2.0
+el aeropuerto,Santa Lucía,10.0
+el aeropuerto,aeropuerto,41.0
+el aeropuerto,que,50.0
+el aeropuerto,eso,4.0
+el aeropuerto,les,3.0
+el aeropuerto,yo,4.0
+el aeropuerto,lo,7.0
+el aeropuerto,la construcción,3.0
+los conservadores,les,2.0
+los conservadores,que,6.0
+los conservadores,lo,2.0
+los conservadores,qué,2.0
+los conservadores,eso,3.0
+las causas,la violencia,7.0
+las causas,que,8.0
+las causas,esto,2.0
+las causas,eso,2.0
+las causas,nosotros,2.0
+", cero",corrupción,3.0
+", cero",eso,4.0
+", cero",impunidad,3.0
+", cero",la corrupción,2.0
+", cero",que,3.0
+pensiones,los trabajadores,2.0
+pensiones,que,4.0
+el cambio,eso,5.0
+el cambio,lo,3.0
+el cambio,que,6.0
+cambio,eso,3.0
+cambio,que,3.0
+Pemex,que,50.0
+Pemex,lo,9.0
+Pemex,les,5.0
+Pemex,las empresas,5.0
+Pemex,qué,2.0
+Pemex,esto,2.0
+Pemex,eso,8.0
+Pemex,México,3.0
+Pemex,le,5.0
+Pemex,los trabajadores,2.0
+yo,le,40.0
+yo,lo,200.0
+yo,que,391.0
+yo,les,50.0
+yo,México,14.0
+yo,la gente,14.0
+yo,todos,13.0
+yo,eso,232.0
+yo,Poder Judicial,5.0
+yo,el Poder Judicial,4.0
+yo,esto,39.0
+yo,el fraude,3.0
+yo,homicidios,3.0
+yo,cómo,9.0
+yo,nosotros,14.0
+yo,los empresarios,2.0
+yo,Yo,8.0
+yo,qué,42.0
+yo,trabajo,3.0
+yo,el periodo neoliberal,3.0
+yo,aeropuerto,3.0
+yo,la violencia,2.0
+las empresas,les,17.0
+las empresas,que,42.0
+las empresas,los trabajadores,5.0
+las empresas,eso,10.0
+las empresas,lo,21.0
+las empresas,los empresarios,3.0
+las empresas,esto,2.0
+las empresas,le,5.0
+las empresas,la construcción,2.0
+homicidios,que,17.0
+homicidios,eso,2.0
+homicidios,esto,4.0
+homicidios,lo,3.0
+homicidios,la violencia,2.0
+el periodo neoliberal,eso,18.0
+el periodo neoliberal,nosotros,2.0
+el periodo neoliberal,que,30.0
+el periodo neoliberal,corrupción,3.0
+el periodo neoliberal,México,2.0
+el periodo neoliberal,qué,3.0
+el periodo neoliberal,lo,8.0
+el periodo neoliberal,esto,5.0
+el periodo neoliberal,la corrupción,2.0
+el periodo neoliberal,cómo,2.0
+el periodo neoliberal,les,3.0
+Yo,que,38.0
+Yo,le,4.0
+Yo,les,4.0
+Yo,cómo,2.0
+Yo,lo,11.0
+Yo,eso,19.0
+Yo,la gente,3.0
+Yo,nosotros,3.0
+Yo,esto,4.0
+Yo,corrupción,3.0
+Yo,la corrupción,3.0
+Yo,todos,3.0
+Yo,qué,3.0
+Yo,Poder Judicial,2.0
+la impunidad,corrupción,4.0
+la impunidad,eso,5.0
+la impunidad,la corrupción,6.0
+la impunidad,que,8.0
+la impunidad,impunidad,6.0
+México,lo,61.0
+México,que,165.0
+México,eso,88.0
+México,le,10.0
+México,les,11.0
+México,qué,4.0
+México,nosotros,7.0
+México,el fraude,2.0
+México,corrupción,2.0
+México,país,2.0
+México,la gente,3.0
+México,esto,4.0
+México,todos,2.0
+México,la corrupción,3.0
+México,cómo,2.0
+nosotros,les,14.0
+nosotros,que,122.0
+nosotros,eso,74.0
+nosotros,lo,42.0
+nosotros,esto,10.0
+nosotros,la gente,6.0
+nosotros,los trabajadores,3.0
+nosotros,qué,8.0
+nosotros,todos,8.0
+nosotros,Poder Judicial,3.0
+nosotros,los derechos humanos,4.0
+nosotros,el Poder Judicial,2.0
+nosotros,le,4.0
+nosotros,trabajo,2.0
+nosotros,la violencia,4.0
+esto,eso,124.0
+esto,que,208.0
+esto,trabajo,3.0
+esto,le,11.0
+esto,les,26.0
+esto,lo,90.0
+esto,cómo,5.0
+esto,los trabajadores,2.0
+esto,qué,21.0
+esto,todos,3.0
+esto,el problema,3.0
+esto,la gente,8.0
+esto,corrupción,2.0
+esto,los cambios,2.0
+esto,Poder Judicial,2.0
+esto,el Poder Judicial,2.0
+cómo,eso,47.0
+cómo,que,104.0
+cómo,lo,32.0
+cómo,qué,10.0
+cómo,les,13.0
+cómo,le,15.0
+cómo,la gente,2.0
+cómo,todos,2.0
+cómo,corrupción,2.0
+los empresarios,eso,3.0
+los empresarios,les,4.0
+los empresarios,que,10.0
+los empresarios,lo,4.0
+los empresarios,los trabajadores,2.0
+los empresarios,le,2.0
+cambios,eso,3.0
+cambios,lo,2.0
+cambios,que,3.0
+lo,que,1045.0
+lo,eso,521.0
+lo,le,133.0
+lo,les,105.0
+lo,el problema,3.0
+lo,todos,26.0
+lo,la corrupción,10.0
+lo,la gente,25.0
+lo,trabajo,11.0
+lo,qué,72.0
+lo,el Poder Judicial,23.0
+lo,fraude,2.0
+lo,los fraudes electorales,2.0
+lo,el fraude,4.0
+lo,Poder Judicial,20.0
+lo,los trabajadores,13.0
+lo,corrupción,4.0
+lo,los cambios,3.0
+lo,aeropuerto,7.0
+lo,los derechos humanos,2.0
+lo,la violencia,5.0
+lo,el fraude electoral,2.0
+lo,paz,2.0
+lo,la refinería,2.0
+Poder Judicial,el Poder Judicial,40.0
+Poder Judicial,eso,24.0
+Poder Judicial,que,43.0
+Poder Judicial,la corrupción,2.0
+Poder Judicial,le,2.0
+impunidad,que,11.0
+impunidad,eso,8.0
+impunidad,corrupción,5.0
+impunidad,la corrupción,4.0
+el problema,eso,6.0
+el problema,que,13.0
+el problema,la violencia,4.0
+paz,que,7.0
+paz,eso,3.0
+paz,la violencia,2.0
+la violencia,que,43.0
+la violencia,eso,22.0
+la violencia,todos,2.0
+la violencia,los derechos humanos,2.0
+la violencia,la gente,2.0
+la gente,que,97.0
+la gente,todos,6.0
+la gente,eso,51.0
+la gente,le,16.0
+la gente,les,7.0
+la gente,qué,10.0
+la gente,la corrupción,2.0
+la construcción,que,15.0
+la construcción,la industria,3.0
+la construcción,aeropuerto,5.0
+la construcción,la refinería,5.0
+la construcción,las refinerías,2.0
+la construcción,Santa Lucía,2.0
+los cambios,eso,7.0
+los cambios,que,8.0
+los cambios,los caminos,2.0
+el conservadurismo,eso,2.0
+el conservadurismo,le,2.0
+el conservadurismo,que,3.0
+eso,el Poder Judicial,26.0
+eso,que,1299.0
+eso,los trabajadores,21.0
+eso,trabajo,23.0
+eso,corrupción,13.0
+eso,la corrupción,26.0
+eso,país,7.0
+eso,los caminos,2.0
+eso,todos,50.0
+eso,les,150.0
+eso,le,102.0
+eso,qué,111.0
+eso,los derechos humanos,12.0
+eso,Santa Lucía,4.0
+eso,el fraude electoral,2.0
+eso,fraude,2.0
+eso,la refinería,5.0
+eso,aeropuerto,4.0
+eso,el fraude,3.0
+trabajo,los trabajadores,19.0
+trabajo,que,31.0
+trabajo,les,3.0
+trabajo,qué,3.0
+le,que,319.0
+le,les,32.0
+le,qué,12.0
+le,2006,2.0
+le,todos,5.0
+le,el fraude,5.0
+le,la corrupción,2.0
+le,el Poder Judicial,2.0
+le,fraude,4.0
+las refinerías,la refinería,5.0
+las refinerías,que,5.0
+2006,que,7.0
+2006,el fraude,6.0
+2006,fraude,3.0
+los caminos,que,4.0
+los derechos humanos,que,19.0
+los derechos humanos,les,2.0
+país,que,11.0
+país,corrupción,2.0
+país,la corrupción,2.0
+los fraudes electorales,que,3.0
+la industria,que,4.0
+Santa Lucía,aeropuerto,7.0
+Santa Lucía,que,11.0
+fraude,el fraude,9.0
+fraude,el fraude electoral,5.0
+fraude,que,14.0
+qué,que,187.0
+qué,les,19.0
+qué,los trabajadores,2.0
+qué,todos,4.0
+qué,la corrupción,2.0
+los trabajadores,que,40.0
+los trabajadores,les,6.0
+la corrupción,corrupción,14.0
+la corrupción,que,44.0
+la corrupción,el Poder Judicial,2.0
+la corrupción,les,2.0
+la refinería,que,18.0
+la refinería,aeropuerto,2.0
+les,que,337.0
+les,todos,5.0
+les,corrupción,2.0
+les,aeropuerto,2.0
+corrupción,que,23.0
+corrupción,todos,2.0
+el fraude,el fraude electoral,4.0
+el fraude,que,19.0
+el Poder Judicial,que,47.0
+que,aeropuerto,45.0
+que,todos,91.0
+que,el fraude electoral,10.0

@@ -1,0 +1,564 @@
+id,label,weight
+", cero",", cero",5
+", de televisión",", de televisión",3
+", la compañera",", la compañera",5
+", nada",", nada",9
+", niños",", niños",4
+", presidente",", presidente",7
+", todos",", todos",5
+", tú",", tú",6
+", uno",", uno",3
+2006,2006,7
+36 años,36 años,3
+Acapulco,Acapulco,10
+Acuérdense,Acuérdense,3
+Aguilar Camín,Aguilar Camín,3
+Alcocer,Alcocer,9
+América,América,5
+Argentina,Argentina,4
+Assange,Assange,3
+Baja California,Baja California,8
+Baja California Sur,Baja California Sur,3
+Banco de México,Banco de México,9
+Banco del Bienestar,Banco del Bienestar,8
+Biden,Biden,21
+Bienestar,Bienestar,3
+"Bueno, vámonos","Bueno, vámonos",4
+COVID,COVID,13
+Calakmul,Calakmul,4
+Calderón,Calderón,24
+Campeche,Campeche,5
+Canadá,Canadá,3
+Cancún,Cancún,6
+Centroamérica,Centroamérica,4
+Chetumal,Chetumal,3
+Chiapas,Chiapas,10
+Chihuahua,Chihuahua,9
+China,China,3
+Claudia,Claudia,3
+Claudio X.,Claudio X.,3
+Coatzacoalcos,Coatzacoalcos,3
+Colima,Colima,4
+Colombia,Colombia,6
+Cuba,Cuba,6
+Cuál,Cuál,3
+Cómo,Cómo,13
+Dos Bocas,Dos Bocas,6
+Economía,Economía,6
+Educación,Educación,3
+El Universal,El Universal,7
+Ese,Ese,6
+Eso,Eso,47
+Estados Unidos,Estados Unidos,89
+Esto,Esto,20
+Felipe Calderón,Felipe Calderón,6
+Fox,Fox,12
+García Luna,García Luna,7
+Gobernación,Gobernación,21
+Gobierno,Gobierno,9
+González,González,8
+Guanajuato,Guanajuato,11
+Guatemala,Guatemala,3
+Guerrero,Guerrero,17
+Hacienda,Hacienda,7
+Hidalgo,Hidalgo,7
+Hugo López-Gatell,Hugo López-Gatell,11
+IMSS-Bienestar,IMSS-Bienestar,5
+INTERLOCUTORA,INTERLOCUTORA,6
+JESÚS RAMÍREZ CUEVAS,JESÚS RAMÍREZ CUEVAS,5
+Jalisco,Jalisco,3
+Jesús,Jesús,8
+Jorge Alcocer,Jorge Alcocer,6
+Lo mismo,Lo mismo,3
+Loret de Mola,Loret de Mola,3
+Madero,Madero,6
+Marcelo,Marcelo,5
+Marina,Marina,9
+Medio Ambiente,Medio Ambiente,6
+Minatitlán,Minatitlán,3
+Monterrey,Monterrey,4
+Muchas gracias,Muchas gracias,3
+México,México,166
+Nada,Nada,3
+New York Times,New York Times,4
+Nosotros,Nosotros,14
+Oaxaca,Oaxaca,28
+Ojeda,Ojeda,3
+PAN,PAN,6
+PREGUNTA,PREGUNTA,9
+PRI,PRI,4
+Palenque,Palenque,7
+Pemex,Pemex,50
+Perú,Perú,5
+Poder Judicial,Poder Judicial,43
+Puebla,Puebla,19
+Querétaro,Querétaro,3
+Quintana Roo,Quintana Roo,3
+Qué,Qué,13
+Reforma,Reforma,34
+Rosa Icela,Rosa Icela,10
+Rosa Icela Rodríguez,Rosa Icela Rodríguez,5
+Rusia,Rusia,6
+Salinas,Salinas,5
+Santa Lucía,Santa Lucía,11
+Seguridad Pública,Seguridad Pública,3
+Sinaloa,Sinaloa,5
+Sonora,Sonora,13
+Tabasco,Tabasco,7
+Televisa,Televisa,13
+Texas,Texas,5
+Texcoco,Texcoco,21
+Tijuana,Tijuana,4
+Tren Maya,Tren Maya,33
+Trump,Trump,4
+Tulum,Tulum,12
+Twitter,Twitter,4
+Ucrania,Ucrania,6
+Ustedes,Ustedes,3
+Veracruz,Veracruz,21
+Xóchitl,Xóchitl,3
+Yo,Yo,42
+Yucatán,Yucatán,9
+Zedillo,Zedillo,4
+\,\,6
+acuerdo,acuerdo,11
+acuerdos,acuerdos,7
+adultos mayores,adultos mayores,14
+aeropuerto,aeropuerto,45
+agua,agua,32
+algo,algo,4
+apoyo,apoyo,3
+aprehensión,aprehensión,3
+autoridad moral,autoridad moral,4
+año,año,14
+bienestar,bienestar,4
+cambio,cambio,3
+cambios,cambios,3
+candidato,candidato,3
+candidatos,candidatos,6
+clases,clases,5
+combustible,combustible,3
+comunicación,comunicación,4
+confianza,confianza,6
+conservadurismo,conservadurismo,3
+coronavirus,coronavirus,5
+corrupción,corrupción,25
+crecimiento,crecimiento,7
+crecimiento económico,crecimiento económico,4
+crédito,crédito,3
+créditos,créditos,10
+cuál,cuál,3
+cuánto,cuánto,5
+cuántos,cuántos,3
+cómo,cómo,113
+delincuencia,delincuencia,3
+democracia,democracia,18
+derecho,derecho,6
+derechos humanos,derechos humanos,22
+desarrollo,desarrollo,4
+dinero,dinero,17
+discapacidad,discapacidad,12
+doctor,doctor,5
+donde,donde,50
+drogas,drogas,3
+dólares,dólares,51
+dónde,dónde,10
+el Banco de México,el Banco de México,5
+el Banco del Bienestar,el Banco del Bienestar,3
+el Ejército,el Ejército,3
+el PAN,el PAN,5
+el Perú,el Perú,3
+el Poder Judicial,el Poder Judicial,47
+el Reforma,el Reforma,19
+el Tren Maya,el Tren Maya,30
+el aeropuerto,el aeropuerto,50
+el agua,el agua,16
+el cambio,el cambio,6
+el camino,el camino,6
+el caso,el caso,44
+el compañero,el compañero,3
+el compromiso,el compromiso,4
+el conservadurismo,el conservadurismo,3
+el consumo,el consumo,5
+el contrato,el contrato,4
+el coronavirus,el coronavirus,5
+el debate,el debate,3
+el derecho,el derecho,23
+el dinero,el dinero,12
+el director,el director,3
+el doctor,el doctor,17
+el domingo,el domingo,5
+el expediente,el expediente,3
+el fiscal,el fiscal,3
+el fraude,el fraude,19
+el fraude electoral,el fraude electoral,10
+el gas,el gas,5
+el gobernador,el gobernador,36
+el gobierno,el gobierno,76
+el informe,el informe,6
+el internet,el internet,3
+el interés público,el interés público,3
+el libro,el libro,3
+el litio,el litio,4
+el litro,el litro,4
+el lunes,el lunes,5
+el maestro,el maestro,3
+el marco legal,el marco legal,3
+el medio ambiente,el medio ambiente,9
+el mundo,el mundo,5
+el número,el número,3
+el país,el país,12
+el periodismo,el periodismo,7
+el periodo neoliberal,el periodo neoliberal,30
+el periódico,el periódico,6
+el peso,el peso,4
+el petróleo,el petróleo,13
+el plan,el plan,9
+el precio,el precio,33
+el presidente,el presidente,68
+el presupuesto,el presupuesto,20
+el problema,el problema,13
+el programa,el programa,17
+el pueblo,el pueblo,62
+el que,el que,3
+el robo,el robo,5
+el salario,el salario,3
+el salario mínimo,el salario mínimo,6
+el secretario,el secretario,19
+el sector privado,el sector privado,3
+el tema,el tema,3
+el tiempo,el tiempo,6
+el tramo,el tramo,9
+el tratado,el tratado,3
+el tren,el tren,4
+el tribunal,el tribunal,3
+el video,el video,9
+el viernes,el viernes,3
+ellos,ellos,67
+el New York Times,el New York Times,3
+el Reforma,el Reforma,7
+empleos,empleos,3
+empresas,empresas,13
+energía,energía,9
+energía eléctrica,energía eléctrica,19
+esa,esa,6
+ese,ese,11
+eso,eso,1348
+estado,estado,5
+este,este,4
+este acuerdo,este acuerdo,3
+este asunto,este asunto,5
+este año,este año,8
+este plan,este plan,3
+este programa,este programa,5
+esto,esto,228
+expresión,expresión,10
+familia,familia,6
+fertilizante,fertilizante,3
+fertilizantes,fertilizantes,6
+fondo,fondo,6
+fraude,fraude,14
+gas,gas,31
+gasolinas,gasolinas,6
+gobernador,gobernador,21
+gobierno,gobierno,72
+hectáreas,hectáreas,13
+homicidio,homicidio,5
+homicidios,homicidios,17
+hospitales,hospitales,15
+impuestos,impuestos,15
+impunidad,impunidad,13
+inflación,inflación,6
+información,información,64
+inseguridad,inseguridad,3
+internet,internet,13
+inversiones,inversiones,4
+inversión,inversión,20
+inversión extranjera,inversión extranjera,9
+justicia,justicia,3
+jóvenes,jóvenes,3
+la,la,23
+la Ciudad de México,la Ciudad de México,12
+la Comisión Federal de Electricidad,la Comisión Federal de Electricidad,49
+la Constitución,la Constitución,31
+la Corte,la Corte,4
+la Cámara de Diputados,la Cámara de Diputados,12
+la DEA,la DEA,3
+la Defensa,la Defensa,4
+la Fiscalía General,la Fiscalía General,8
+la Guardia,la Guardia,6
+la Guardia Nacional,la Guardia Nacional,28
+la ONU,la ONU,4
+la Reforma Energética,la Reforma Energética,3
+la Secretaría de Marina,la Secretaría de Marina,11
+la Secretaría de la Defensa,la Secretaría de la Defensa,12
+la UNAM,la UNAM,3
+la autoridad,la autoridad,5
+la campaña,la campaña,6
+la candidata,la candidata,4
+la carta,la carta,3
+la casa,la casa,4
+la ciudad,la ciudad,7
+la compañera,la compañera,4
+la construcción,la construcción,15
+la corrupción,la corrupción,44
+la corte,la corte,6
+la crisis,la crisis,5
+la crisis económica,la crisis económica,3
+la cámara,la cámara,3
+la decisión,la decisión,3
+la delincuencia,la delincuencia,4
+la democracia,la democracia,33
+la deuda,la deuda,3
+la deuda pública,la deuda pública,3
+la economía,la economía,37
+la economía popular,la economía popular,6
+la educación,la educación,33
+la educación pública,la educación pública,7
+la elección,la elección,4
+la empresa,la empresa,25
+la energía eléctrica,la energía eléctrica,12
+la escuela,la escuela,3
+la familia,la familia,9
+la fiscalía,la fiscalía,51
+la foto,la foto,7
+la frontera,la frontera,4
+la fuerza,la fuerza,3
+la gasolina,la gasolina,11
+la gente,la gente,98
+la gobernadora,la gobernadora,8
+la guerra,la guerra,12
+la guerra sucia,la guerra sucia,4
+la historia,la historia,14
+la impunidad,la impunidad,9
+la industria,la industria,4
+la industria eléctrica,la industria eléctrica,16
+la inflación,la inflación,4
+la información,la información,42
+la inseguridad,la inseguridad,11
+la inversión,la inversión,15
+la inversión extranjera,la inversión extranjera,12
+la inversión pública,la inversión pública,8
+la investigación,la investigación,11
+la justicia,la justicia,7
+la ley,la ley,9
+la libertad,la libertad,24
+la luz,la luz,7
+la maestra,la maestra,3
+la mal llamada reforma educativa,la mal llamada reforma educativa,4
+la mañana,la mañana,16
+la mañanera,la mañanera,5
+la noche,la noche,6
+la pandemia,la pandemia,31
+la paz,la paz,23
+la pensión,la pensión,21
+la planta,la planta,4
+la política,la política,51
+la política neoliberal,la política neoliberal,11
+la producción,la producción,9
+la radio,la radio,12
+la refinería,la refinería,18
+la reforma,la reforma,12
+la reforma constitucional,la reforma constitucional,4
+la reforma eléctrica,la reforma eléctrica,3
+la reforma energética,la reforma energética,4
+la reunión,la reunión,29
+la salud,la salud,18
+la secretaria,la secretaria,29
+la seguridad pública,la seguridad pública,6
+la sesión,la sesión,3
+la señora,la señora,4
+la situación,la situación,3
+la tarde,la tarde,7
+la televisión,la televisión,10
+la tranquilidad,la tranquilidad,11
+la transformación,la transformación,34
+la universidad,la universidad,3
+la vacuna,la vacuna,11
+la vacunación,la vacunación,6
+la vida,la vida,17
+la vida pública,la vida pública,13
+la violencia,la violencia,43
+las aduanas,las aduanas,3
+las becas,las becas,3
+las causas,las causas,9
+las cosas,las cosas,15
+las drogas,las drogas,3
+las elecciones,las elecciones,3
+las empresas,las empresas,42
+las estancias infantiles,las estancias infantiles,3
+las familias,las familias,5
+las finanzas públicas,las finanzas públicas,3
+las gasolinas,las gasolinas,20
+las hidroeléctricas,las hidroeléctricas,7
+las maestras,las maestras,3
+las medicinas,las medicinas,4
+las mujeres,las mujeres,9
+las pensiones,las pensiones,17
+las preguntas,las preguntas,3
+las redes sociales,las redes sociales,4
+las refinerías,las refinerías,5
+las universidades,las universidades,7
+las universidades públicas,las universidades públicas,3
+las vacunas,las vacunas,8
+le,le,335
+les,les,353
+libertad,libertad,13
+lo,lo,1085
+lo mismo,lo mismo,3
+los,los,27
+los adultos mayores,los adultos mayores,19
+los bancos,los bancos,10
+los cambios,los cambios,8
+los caminos,los caminos,4
+los candidatos,los candidatos,5
+los ciudadanos,los ciudadanos,6
+los combustibles,los combustibles,4
+los conservadores,los conservadores,6
+los contratos,los contratos,4
+los corruptos,los corruptos,3
+los créditos,los créditos,5
+los derechos humanos,los derechos humanos,19
+los empresarios,los empresarios,10
+los estados,los estados,3
+los fertilizantes,los fertilizantes,3
+los fraudes electorales,los fraudes electorales,3
+los gobernadores,los gobernadores,14
+los homicidios,los homicidios,3
+los hospitales,los hospitales,8
+los jueces,los jueces,6
+los jóvenes,los jóvenes,27
+los libros,los libros,7
+los maestros,los maestros,23
+los medicamentos,los medicamentos,16
+los medios,los medios,15
+los migrantes,los migrantes,20
+los ministros,los ministros,9
+los médicos,los médicos,12
+los niños,los niños,14
+los padres,los padres,4
+los partidos,los partidos,3
+los periodistas,los periodistas,12
+los periódicos,los periódicos,5
+los precios,los precios,12
+los productores,los productores,3
+los programas,los programas,4
+los pueblos,los pueblos,3
+los puertos,los puertos,8
+los responsables,los responsables,3
+los servidores públicos,los servidores públicos,5
+los trabajadores,los trabajadores,41
+los trenes,los trenes,5
+maestros,maestros,11
+manera pacífica,manera pacífica,3
+maíz,maíz,3
+me,me,23
+medicamentos,medicamentos,22
+medio ambiente,medio ambiente,7
+migrantes,migrantes,20
+mucho gusto,mucho gusto,3
+mucho tiempo,mucho tiempo,6
+mundo,mundo,11
+médicos,médicos,15
+nada,nada,46
+nadie,nadie,28
+neoliberalismo,neoliberalismo,3
+ningún problema,ningún problema,5
+niñas,niñas,7
+niños,niños,6
+nos,nos,17
+nosotros,nosotros,126
+nuestros paisanos migrantes,nuestros paisanos migrantes,3
+orden,orden,3
+oro,oro,3
+pasajeros,pasajeros,3
+paz,paz,7
+país,país,12
+pensiones,pensiones,4
+pensión,pensión,8
+periodismo,periodismo,25
+periodistas,periodistas,4
+pesos,pesos,68
+petróleo,petróleo,37
+política,política,10
+preguntas,preguntas,18
+presidente,presidente,68
+presupuesto,presupuesto,16
+problemas,problemas,3
+pruebas,pruebas,3
+pueblo,pueblo,83
+que,que,2922
+quien,quien,6
+quienes,quienes,22
+quién,quién,13
+quiénes,quiénes,3
+qué,qué,198
+radio,radio,25
+responsabilidad,responsabilidad,3
+respuestas,respuestas,14
+riego,riego,9
+robo,robo,7
+robots,robots,3
+salud,salud,41
+salud pública,salud pública,3
+secretario,secretario,4
+sector empresarial,sector empresarial,4
+sector privado,sector privado,3
+seguridad,seguridad,24
+semana,semana,6
+señor,señor,4
+te,te,4
+televisión,televisión,6
+teléfono,teléfono,5
+territorio nacional,territorio nacional,4
+texto,texto,4
+tiempo,tiempo,20
+toda la información,toda la información,3
+todo,todo,30
+todo el país,todo el país,4
+todo el periodo neoliberal,todo el periodo neoliberal,4
+todo eso,todo eso,7
+todo esto,todo esto,10
+todos,todos,95
+todos los días,todos los días,5
+trabajadores,trabajadores,7
+trabajo,trabajo,34
+tramo,tramo,6
+transformación,transformación,32
+tren,tren,4
+trenes,trenes,3
+tribunal,tribunal,4
+tu pregunta,tu pregunta,6
+términos reales,términos reales,3
+tú,tú,26
+un acuerdo,un acuerdo,26
+un banco,un banco,5
+un cambio,un cambio,4
+un candidato,un candidato,3
+un hospital,un hospital,8
+un libro,un libro,3
+un millón,un millón,4
+un partido,un partido,3
+un plan,un plan,4
+un proceso,un proceso,4
+un video,un video,7
+una compañera,una compañera,3
+una empresa,una empresa,7
+una foto,una foto,5
+una investigación,una investigación,3
+una pensión,una pensión,3
+una reforma,una reforma,3
+una reunión,una reunión,17
+una transformación,una transformación,5
+una vez,una vez,3
+uno,uno,9
+usted,usted,5
+ustedes,ustedes,21
+vacunación,vacunación,7
+vacunas,vacunas,7
+vehículos,vehículos,4
+violencia,violencia,28
+yo,yo,411
+él,él,26
+‘Felipe Ángeles,‘Felipe Ángeles,12
+’,’,8

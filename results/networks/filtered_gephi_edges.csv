@@ -1,0 +1,192 @@
+source,target,weight
+la Guardia Nacional,lo,12.0
+la Guardia Nacional,que,28.0
+la Guardia Nacional,les,5.0
+la Guardia Nacional,eso,6.0
+Estados Unidos,el gobierno,22.0
+Estados Unidos,lo,30.0
+Estados Unidos,que,88.0
+Estados Unidos,eso,35.0
+Estados Unidos,México,25.0
+todos,que,91.0
+todos,les,5.0
+todos,eso,50.0
+todos,lo,26.0
+todos,la gente,6.0
+todos,yo,13.0
+todos,nosotros,8.0
+todos,la política,10.0
+todos,le,5.0
+la violencia,que,43.0
+la violencia,eso,22.0
+la violencia,lo,5.0
+el gobierno,lo,40.0
+el gobierno,que,76.0
+el gobierno,eso,34.0
+el gobierno,nosotros,5.0
+el gobierno,yo,7.0
+el gobierno,le,11.0
+el precio,que,33.0
+el precio,eso,10.0
+México,lo,61.0
+México,que,165.0
+México,yo,14.0
+México,eso,88.0
+México,el pueblo,21.0
+México,pueblo,31.0
+México,le,10.0
+México,les,11.0
+México,nosotros,7.0
+aeropuerto,que,45.0
+aeropuerto,lo,7.0
+la Comisión Federal de Electricidad,Pemex,16.0
+la Comisión Federal de Electricidad,que,49.0
+la Comisión Federal de Electricidad,eso,14.0
+la Comisión Federal de Electricidad,les,7.0
+la Comisión Federal de Electricidad,le,6.0
+la Comisión Federal de Electricidad,lo,5.0
+le,que,319.0
+le,lo,133.0
+le,yo,40.0
+le,les,32.0
+le,el pueblo,21.0
+le,pueblo,21.0
+le,esto,11.0
+le,donde,5.0
+le,eso,102.0
+le,la gente,16.0
+le,la fiscalía,17.0
+le,qué,12.0
+le,cómo,15.0
+le,la política,5.0
+le,las empresas,5.0
+le,Pemex,5.0
+lo,que,1045.0
+lo,eso,521.0
+lo,yo,200.0
+lo,les,105.0
+lo,Pemex,9.0
+lo,esto,90.0
+lo,la política,19.0
+lo,nosotros,42.0
+lo,cómo,32.0
+lo,la corrupción,10.0
+lo,la gente,25.0
+lo,ellos,15.0
+lo,qué,72.0
+lo,el Poder Judicial,23.0
+lo,la fiscalía,35.0
+lo,donde,16.0
+lo,pueblo,19.0
+lo,Poder Judicial,20.0
+lo,los trabajadores,13.0
+lo,el pueblo,12.0
+lo,el periodo neoliberal,8.0
+lo,nada,17.0
+lo,salud,13.0
+lo,las empresas,21.0
+lo,Yo,11.0
+lo,nadie,8.0
+lo,el caso,7.0
+la corrupción,corrupción,14.0
+la corrupción,eso,26.0
+la corrupción,que,44.0
+Poder Judicial,el Poder Judicial,40.0
+Poder Judicial,eso,24.0
+Poder Judicial,que,43.0
+Poder Judicial,yo,5.0
+la gente,que,97.0
+la gente,yo,14.0
+la gente,eso,51.0
+la gente,el pueblo,14.0
+la gente,pueblo,15.0
+la gente,les,7.0
+la gente,nosotros,6.0
+la gente,ellos,5.0
+la gente,esto,8.0
+la gente,qué,10.0
+qué,eso,111.0
+qué,que,187.0
+qué,esto,21.0
+qué,ellos,5.0
+qué,cómo,10.0
+qué,nada,7.0
+qué,nosotros,8.0
+qué,les,19.0
+qué,los jóvenes,5.0
+qué,yo,42.0
+el Poder Judicial,eso,26.0
+el Poder Judicial,que,47.0
+los jóvenes,que,25.0
+los jóvenes,eso,10.0
+la fiscalía,eso,26.0
+la fiscalía,que,51.0
+la fiscalía,yo,9.0
+eso,que,1299.0
+eso,cómo,47.0
+eso,los trabajadores,21.0
+eso,corrupción,13.0
+eso,esto,124.0
+eso,la política,43.0
+eso,yo,232.0
+eso,les,150.0
+eso,pueblo,52.0
+eso,nosotros,74.0
+eso,el pueblo,34.0
+eso,ellos,30.0
+eso,el periodo neoliberal,18.0
+eso,donde,12.0
+eso,las empresas,10.0
+eso,nada,19.0
+eso,nadie,14.0
+eso,salud,10.0
+eso,el caso,8.0
+eso,Yo,19.0
+eso,Pemex,8.0
+cómo,que,104.0
+cómo,esto,5.0
+cómo,yo,9.0
+cómo,les,13.0
+las empresas,les,17.0
+las empresas,que,42.0
+las empresas,los trabajadores,5.0
+las empresas,Pemex,5.0
+las empresas,ellos,5.0
+donde,que,49.0
+nosotros,les,14.0
+nosotros,que,122.0
+nosotros,esto,10.0
+nosotros,nadie,5.0
+nosotros,yo,14.0
+nosotros,nada,5.0
+yo,que,391.0
+yo,les,50.0
+yo,esto,39.0
+yo,nada,11.0
+yo,la política,7.0
+yo,ellos,7.0
+yo,Yo,8.0
+salud,que,41.0
+pueblo,el pueblo,56.0
+pueblo,que,83.0
+nada,nadie,8.0
+nada,que,34.0
+nada,les,7.0
+que,les,337.0
+que,Pemex,50.0
+que,corrupción,23.0
+que,Yo,38.0
+que,esto,208.0
+que,la política,51.0
+que,ellos,63.0
+que,el pueblo,62.0
+que,el periodo neoliberal,30.0
+que,los trabajadores,40.0
+que,el caso,42.0
+que,nadie,20.0
+los trabajadores,les,6.0
+la política,esto,5.0
+esto,les,26.0
+esto,el periodo neoliberal,5.0
+ellos,les,10.0
+Pemex,les,5.0
