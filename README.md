@@ -14,20 +14,24 @@ The project processes monthly transcript files across the presidential period (2
 
 ## Interactive Retina Graph Deployments
 
-Explore the semantic network across complementary structural views:
+Explore the semantic network across three complementary structural metrics (all preserving the same spatial topology and modularity community colors):
 
-* **Weight View (Lexical Prominence & Co-occurrence Strength):** Highlights frequently occurring terms and strong co-occurrence ties across the network.  
-  * Deployment URL: `https://ouestware.gitlab.io/retina/beta/#/graph/?url=https%3A%2F%2Fgist.githubusercontent.com%2Fvivianaberron%2Fcd5822d94d79a267091ae57ba7de8845%2Fraw%2Fa6037b5a63eb9536da2b9c0caa7708f4c85f7639%2Fnetwork-7fe6f373-656.gexf&nr=0.522&er=0.891&lt=1.326&le=22`
-* **Betweenness Centrality View (Bridging & Inter-Cluster Mediation):** Emphasizes nodes that connect otherwise distinct semantic communities.  
-  * Deployment URL: `https://ouestware.gitlab.io/retina/beta/#/graph/?url=https%3A%2F%2Fgist.githubusercontent.com%2Fvivianaberron%2F2b1204502783411faeb3b8bb7147ecf9%2Fraw%2Fccb4f6fae4b2c8adbae121524c600ee2f905d837%2Fnetwork-ffeb239e-77f.gexf&nr=0.826&er=1.043&lt=3.453&ls=8&le=13`
-* **Third View — `Degree / [Confirm Parameter Name]`:** Captures direct connectivity / structural positioning within the graph.  
-  * Deployment URL: `https://ouestware.gitlab.io/retina/beta/#/graph/?url=https%3A%2F%2Fgist.githubusercontent.com%2Fvivianaberron%2Fefdd190c0a76ca2b294b29aa3b235838%2Fraw%2F9d3134ecd7a26a912f77d5114dd446474202bf94%2Fnetwork-61c7ffd6-ce9.gexf&nr=0.805&er=1.413&lt=2.715&le=22`
+* **[View A — Lexical Prominence & Discursive Repetition (`Weight`)](https://ouestware.gitlab.io/retina/beta/#/graph/?url=https%3A%2F%2Fgist.githubusercontent.com%2Fvivianaberron%2Fcd5822d94d79a267091ae57ba7de8845%2Fraw%2Fa6037b5a63eb9536da2b9c0caa7708f4c85f7639%2Fnetwork-7fe6f373-656.gexf&nr=0.522&er=0.891&lt=1.326&le=22):** Sizes nodes by occurrence weight, highlighting terms stabilized through systematic repetition and revealing the lexical hierarchy of the corpus.
+* **[View B — Narrative Bridging & Inter-Cluster Mediation (`Betweenness Centrality`)](https://ouestware.gitlab.io/retina/beta/#/graph/?url=https%3A%2F%2Fgist.githubusercontent.com%2Fvivianaberron%2F2b1204502783411faeb3b8bb7147ecf9%2Fraw%2Fccb4f6fae4b2c8adbae121524c600ee2f905d837%2Fnetwork-ffeb239e-77f.gexf&nr=0.826&er=1.043&lt=3.453&ls=8&le=13):** Sizes nodes by betweenness centrality, surfacing "hinge" concepts that bridge distinct semantic communities and enable narrative transitions across domains (e.g., justice, economy, public policy, and collective identity).
+* **[View C — Local Connectivity & Conceptual Activation (`Degree`)](https://ouestware.gitlab.io/retina/beta/#/graph/?url=https%3A%2F%2Fgist.githubusercontent.com%2Fvivianaberron%2Fefdd190c0a76ca2b294b29aa3b235838%2Fraw%2F9d3134ecd7a26a912f77d5114dd446474202bf94%2Fnetwork-61c7ffd6-ce9.gexf&nr=0.805&er=1.413&lt=2.715&le=22):** Sizes nodes by direct degree (number of immediate neighbors), identifying high-connectivity hubs (*frame cues* / conceptual triggers) that immediately activate dense associative neighborhoods.
 
 > **Visuals tip:**
 > <img width="1430" height="694" alt="Screenshot 2026-12-14 at 5 21 35 p m" src="https://github.com/user-attachments/assets/44370880-1cd8-485b-8f96-6087af191601" />
 <img width="1434" height="694" alt="Screenshot 2026-12-14 at 5 24 58 p m" src="https://github.com/user-attachments/assets/84d58939-f1b1-4437-9086-e8e71f3f9c2c" />
 <img width="1423" height="700" alt="Screenshot 2026-12-14 at 5 26 18 p m" src="https://github.com/user-attachments/assets/14bf4ae9-8851-42fa-bee4-aaf4a817c8e9" />
 
+## Methodological Note on Hub Dominance (`"yo"`)
+
+Across the network views, the first-person singular pronoun **"yo"** stands out prominently in weight, degree, and betweenness centrality[cite: 2, 5]. This reflects both linguistic properties of the corpus and pipeline design choices:
+
+* **Pragmatic deixis in Spanish oral discourse:** Because Spanish is a *pro-drop* language where person inflection is already marked on the verb, overt uses of **"yo"** in spontaneous spoken press conferences often carry pragmatic emphasis, stance-taking, or enunciative anchoring rather than mere syntactic necessity.
+* **Noun-chunk extraction & lexical fragmentation:** When extracting `noun_chunks` via `spaCy` without filtering personal pronouns or stripping leading articles/variants (e.g., *"pueblo"* vs. *"el pueblo"*, *"Poder Judicial"* vs. *"el Poder Judicial"*), uninflected pronouns like **"yo"** consolidate into a single node and naturally act as high-degree hubs and shortest-path bridges across topical clusters[cite: 3, 5].
+  
 ## Repository Structure
 
 ```text
